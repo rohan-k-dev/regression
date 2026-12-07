@@ -2,25 +2,45 @@
 
 This repository contains interactive HTML files covering different topics related to Regression and Statistical Analysis.
 
-## File Mapping
+## File Mapping and Download Commands
 
-| Text File | Corresponding HTML File |
+| File Name | Topic |
 |---|---|
-| t1.txt | AR Model.html |
-| t2.txt | ARMA Model.html |
-| t3.txt | Confidence interval .html |
-| t4.txt | Correlation,Regression Coefficient and Angle between... |
-| t5.txt | Covariance and Karl Pearson correlation.html |
-| t6.txt | MA Model.html |
-| t7.txt | Multiple Regression model.html |
-| t8.txt | Point Estimation of Regression Parameters.html |
-| t9.txt | Simple Regression Model.html |
-| t10.txt | Transformation of non-linear model to linear form... |
+| h1.html | AR Model |
+| h2.html | ARMA Model |
+| h3.html | Confidence Interval |
+| h4.html | Correlation, Regression Coefficient and Angle |
+| h5.html | Covariance and Karl Pearson Correlation |
+| h6.html | MA Model |
+| h7.html | Multiple Regression Model |
+| h8.html | Point Estimation of Regression Parameters |
+| h9.html | Simple Regression Model |
+| h10.html | Transformation of Non-linear Model to Linear Form |
 
-## Repository Structure
+## cURL Commands
 
-Each text file (t1.txt to t10.txt) corresponds to the HTML file listed above in the same order.
+Download individual HTML files using the following commands:
 
-## Purpose
+curl -o h1.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h1.html
+
+curl -o h2.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h2.html
+
+curl -o h3.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h3.html
+
+curl -o h4.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h4.html
+
+curl -o h5.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h5.html
+
+curl -o h6.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h6.html
+
+curl -o h7.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h7.html
+
+curl -o h8.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h8.html
+
+curl -o h9.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h9.html
+
+curl -o h10.html https://raw.githubusercontent.com/rohan-k-dev/regression/main/h10.html
+
+
 
 To provide interactive learning resources and visual explanations of important concepts in Regression and Statistical Analysis.
