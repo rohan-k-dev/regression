@@ -1,0 +1,26 @@
+# Regression
+
+This repository contains interactive HTML files covering different topics related to Regression and Statistical Analysis.
+
+## File Mapping
+
+| Text File | Corresponding HTML File |
+|---|---|
+| t1.txt | AR Model.html |
+| t2.txt | ARMA Model.html |
+| t3.txt | Confidence interval .html |
+| t4.txt | Correlation,Regression Coefficient and Angle between... |
+| t5.txt | Covariance and Karl Pearson correlation.html |
+| t6.txt | MA Model.html |
+| t7.txt | Multiple Regression model.html |
+| t8.txt | Point Estimation of Regression Parameters.html |
+| t9.txt | Simple Regression Model.html |
+| t10.txt | Transformation of non-linear model to linear form... |
+
+## Repository Structure
+
+Each text file (t1.txt to t10.txt) corresponds to the HTML file listed above in the same order.
+
+## Purpose
+
+To provide interactive learning resources and visual explanations of important concepts in Regression and Statistical Analysis.
